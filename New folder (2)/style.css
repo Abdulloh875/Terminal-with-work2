@@ -1,0 +1,521 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b,#111827);
+color:#fff;
+overflow-x:hidden;
+}
+
+a{
+text-decoration:none;
+}
+
+img{
+max-width:100%;
+display:block;
+}
+
+#loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#0f172a;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+.loader{
+width:70px;
+height:70px;
+border:8px solid #333;
+border-top:8px solid #00c6ff;
+border-radius:50%;
+animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+100%{
+transform:rotate(360deg);
+}
+}
+
+header{
+position:sticky;
+top:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:rgba(15,23,42,.9);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:28px;
+font-weight:700;
+color:#00c6ff;
+}
+
+nav{
+display:flex;
+gap:30px;
+}
+
+nav a{
+color:#fff;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00c6ff;
+}
+
+.header-right{
+display:flex;
+gap:15px;
+align-items:center;
+}
+
+#search{
+padding:12px 18px;
+border:none;
+border-radius:30px;
+width:260px;
+outline:none;
+}
+
+#darkBtn{
+width:48px;
+height:48px;
+border:none;
+border-radius:50%;
+cursor:pointer;
+background:#00c6ff;
+color:#fff;
+font-size:18px;
+transition:.3s;
+}
+
+#darkBtn:hover{
+transform:rotate(180deg);
+}
+
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:80px 8%;
+min-height:90vh;
+}
+
+.hero-left{
+max-width:600px;
+}
+
+.hero-left h1{
+font-size:60px;
+line-height:1.1;
+margin-bottom:20px;
+}
+
+.hero-left p{
+font-size:18px;
+color:#d1d5db;
+line-height:1.8;
+margin-bottom:35px;
+}
+
+.hero-left a{
+display:inline-block;
+padding:15px 40px;
+background:#00c6ff;
+color:#fff;
+border-radius:40px;
+font-weight:600;
+transition:.3s;
+}
+
+.hero-left a:hover{
+background:#0099cc;
+transform:translateY(-5px);
+}
+
+.hero-right img{
+width:520px;
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+50%{
+transform:translateY(-20px);
+}
+}
+.statistics{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+padding:50px 8%;
+}
+
+.box{
+background:rgba(255,255,255,.08);
+padding:30px;
+border-radius:20px;
+text-align:center;
+backdrop-filter:blur(10px);
+transition:.3s;
+}
+
+.box:hover{
+transform:translateY(-10px);
+background:#00c6ff;
+}
+
+.box h2{
+font-size:38px;
+margin-bottom:10px;
+}
+
+.categories{
+padding:70px 8%;
+text-align:center;
+}
+
+.categories h2{
+font-size:40px;
+margin-bottom:40px;
+}
+
+.category-list{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.category{
+padding:15px 30px;
+background:#1e293b;
+border-radius:40px;
+cursor:pointer;
+transition:.3s;
+font-weight:600;
+}
+
+.category:hover{
+background:#00c6ff;
+transform:scale(1.08);
+}
+
+.books{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+}
+
+.book-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:35px;
+}
+
+.book{
+position:relative;
+background:#fff;
+color:#111;
+border-radius:20px;
+overflow:hidden;
+padding:20px;
+transition:.4s;
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.book:hover{
+transform:translateY(-12px);
+}
+
+.book img{
+width:100%;
+height:340px;
+object-fit:cover;
+border-radius:12px;
+}
+
+.badge{
+position:absolute;
+top:18px;
+left:18px;
+background:#ff4757;
+color:#fff;
+padding:8px 14px;
+border-radius:20px;
+font-size:13px;
+font-weight:bold;
+}
+
+.like-btn{
+position:absolute;
+top:18px;
+right:18px;
+width:45px;
+height:45px;
+border:none;
+border-radius:50%;
+background:#fff;
+cursor:pointer;
+font-size:18px;
+transition:.3s;
+}
+
+.like-btn:hover{
+background:#ff4757;
+color:#fff;
+transform:scale(1.1);
+}
+
+.book h2{
+margin-top:20px;
+font-size:24px;
+}
+
+.book p{
+margin:10px 0;
+color:#666;
+}
+
+.rating{
+color:#f39c12;
+font-size:18px;
+margin-bottom:15px;
+}
+
+.book h3{
+font-size:28px;
+color:#00a86b;
+margin-bottom:20px;
+}
+
+.buy-btn{
+display:block;
+text-align:center;
+padding:14px;
+background:#00c6ff;
+color:#fff;
+border-radius:10px;
+font-weight:bold;
+transition:.3s;
+}
+
+.buy-btn:hover{
+background:#111827;
+}
+.reviews{
+padding:80px 8%;
+text-align:center;
+}
+
+.review-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.review{
+background:rgba(255,255,255,.08);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(12px);
+transition:.3s;
+}
+
+.review:hover{
+transform:translateY(-10px);
+background:#1e293b;
+}
+
+.review p{
+margin:20px 0;
+line-height:1.8;
+color:#ddd;
+}
+
+.review h4{
+color:#00c6ff;
+}
+
+footer{
+margin-top:80px;
+padding:60px 8%;
+background:#0b1120;
+text-align:center;
+}
+
+footer h2{
+font-size:36px;
+margin-bottom:20px;
+color:#00c6ff;
+}
+
+footer p{
+color:#bbb;
+margin:10px 0;
+}
+
+#topBtn{
+position:fixed;
+right:25px;
+bottom:25px;
+width:55px;
+height:55px;
+border:none;
+border-radius:50%;
+background:#00c6ff;
+color:#fff;
+font-size:22px;
+cursor:pointer;
+display:none;
+box-shadow:0 10px 20px rgba(0,0,0,.3);
+transition:.3s;
+}
+
+#topBtn:hover{
+transform:translateY(-5px);
+background:#0095c8;
+}
+
+.dark{
+background:#f5f5f5;
+color:#111;
+}
+
+.dark header{
+background:#fff;
+}
+
+.dark nav a{
+color:#111;
+}
+
+.dark .book{
+background:#fff;
+color:#111;
+}
+
+.dark .review{
+background:#fff;
+color:#111;
+}
+
+.dark footer{
+background:#fff;
+color:#111;
+}
+
+@media(max-width:992px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+gap:50px;
+}
+
+.hero-left h1{
+font-size:45px;
+}
+
+.hero-right img{
+width:100%;
+max-width:450px;
+}
+
+header{
+flex-direction:column;
+gap:20px;
+}
+
+nav{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+#search{
+width:100%;
+max-width:300px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero-left h1{
+font-size:36px;
+}
+
+.title{
+font-size:30px;
+}
+
+.book img{
+height:280px;
+}
+
+.statistics{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
+@media(max-width:480px){
+
+.statistics{
+grid-template-columns:1fr;
+}
+
+.book-grid{
+grid-template-columns:1fr;
+}
+
+.category-list{
+flex-direction:column;
+align-items:center;
+}
+
+header{
+padding:15px;
+}
+
+.hero{
+padding:50px 20px;
+}
+
+.books,
+.categories,
+.reviews{
+padding:60px 20px;
+}
+
+footer{
+padding:40px 20px;
+}
+
+}

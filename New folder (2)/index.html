@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BookVerse | Online Book Store</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div id="loader">
+
+<div class="loader"></div>
+
+</div>
+
+<header>
+
+<div class="logo">
+
+<i class="fa-solid fa-book-open"></i>
+
+<h2>BookVerse</h2>
+
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+
+<a href="#books">Books</a>
+
+<a href="#reviews">Reviews</a>
+
+<a href="#contact">Contact</a>
+
+</nav>
+
+<div class="header-right">
+
+<input
+type="text"
+id="search"
+placeholder="Search books...">
+
+<button id="darkBtn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h1>
+
+Find Your Next
+Favorite Book
+
+</h1>
+
+<p>
+
+Discover thousands of bestselling books.
+
+Business,
+Sports,
+History,
+Technology,
+Finance
+and much more.
+
+</p>
+
+<a href="#books">
+
+Browse Books
+
+</a>
+
+</div>
+
+<div class="hero-right">
+
+<img src="images/banner.png">
+
+</div>
+
+</section>
+
+<section class="statistics">
+
+<div class="box">
+
+<h2 id="visitorCounter">
+
+0
+
+</h2>
+
+<p>
+
+Visitors
+
+</p>
+
+</div>
+
+<div class="box">
+
+<h2>
+
+500+
+
+</h2>
+
+<p>
+
+Books
+
+</p>
+
+</div>
+
+<div class="box">
+
+<h2>
+
+25+
+
+</h2>
+
+<p>
+
+Categories
+
+</p>
+
+</div>
+
+<div class="box">
+
+<h2>
+
+4.9★
+
+</h2>
+
+<p>
+
+Rating
+
+</p>
+
+</div>
+
+</section>
+
+<section class="categories">
+
+<h2>
+
+Popular Categories
+
+</h2>
+
+<div class="category-list">
+
+<div class="category">
+
+📚 Business
+
+</div>
+
+<div class="category">
+
+🏀 Sports
+
+</div>
+
+<div class="category">
+
+💰 Finance
+
+</div>
+
+<div class="category">
+
+🏛 History
+
+</div>
+
+<div class="category">
+
+💻 Technology
+
+</div>
+
+<div class="category">
+
+❤️ Health
+
+</div>
+
+</div>
+
+</section>
+
+<section id="books" class="books">
+
+<h2 class="title">
+
+🔥 Best Selling Books
+
+</h2>
+
+<div class="book-grid">
+    <div class="book">
+
+<span class="badge">BEST SELLER</span>
+
+<button class="like-btn">
+<i class="fa-regular fa-heart"></i>
+</button>
+
+<img src="images/book1.jpg" alt="Atomic Habits">
+
+<h2>Atomic Habits</h2>
+
+<p>James Clear</p>
+
+<div class="rating">
+★★★★★ <span>(4.9)</span>
+</div>
+
+<h3>$18.99</h3>
+
+<a href="YOUR_AFFILIATE_LINK_1" target="_blank" class="buy-btn">
+Buy Now
+</a>
+
+</div>
+
+<div class="book">
+
+<span class="badge">HOT</span>
+
+<button class="like-btn">
+<i class="fa-regular fa-heart"></i>
+</button>
+
+<img src="images/book2.jpg" alt="Rich Dad Poor Dad">
+
+<h2>Rich Dad Poor Dad</h2>
+
+<p>Robert Kiyosaki</p>
+
+<div class="rating">
+★★★★★ <span>(4.8)</span>
+</div>
+
+<h3>$14.99</h3>
+
+<a href="YOUR_AFFILIATE_LINK_2" target="_blank" class="buy-btn">
+Buy Now
+</a>
+
+</div>
+
+<div class="book">
+
+<span class="badge">POPULAR</span>
+
+<button class="like-btn">
+<i class="fa-regular fa-heart"></i>
+</button>
+
+<img src="images/book3.jpg" alt="The Psychology of Money">
+
+<h2>The Psychology of Money</h2>
+
+<p>Morgan Housel</p>
+
+<div class="rating">
+★★★★★ <span>(4.9)</span>
+</div>
+
+<h3>$16.99</h3>
+
+<a href="YOUR_AFFILIATE_LINK_3" target="_blank" class="buy-btn">
+Buy Now
+</a>
+
+</div>
+
+<div class="book">
+
+<span class="badge">SPORTS</span>
+
+<button class="like-btn">
+<i class="fa-regular fa-heart"></i>
+</button>
+
+<img src="images/book4.jpg" alt="The Mamba Mentality">
+
+<h2>The Mamba Mentality</h2>
+
+<p>Kobe Bryant</p>
+
+<div class="rating">
+★★★★★ <span>(4.9)</span>
+</div>
+
+<h3>$22.99</h3>
+
+<a href="YOUR_AFFILIATE_LINK_4" target="_blank" class="buy-btn">
+Buy Now
+</a>
+
+</div>
+
+<div class="book">
+
+<span class="badge">MOTIVATION</span>
+
+<button class="like-btn">
+<i class="fa-regular fa-heart"></i>
+</button>
+
+<img src="images/book5.jpg" alt="Can't Hurt Me">
+
+<h2>Can't Hurt Me</h2>
+
+<p>David Goggins</p>
+
+<div class="rating">
+★★★★★ <span>(4.9)</span>
+</div>
+
+<h3>$18.99</h3>
+
+<a href="YOUR_AFFILIATE_LINK_5" target="_blank" class="buy-btn">
+Buy Now
+</a>
+
+</div>
+
+<div class="book">
+
+<span class="badge">FOOTBALL</span>
+
+<button class="like-btn">
+<i class="fa-regular fa-heart"></i>
+</button>
+
+<img src="images/book6.jpg" alt="Legacy">
+
+<h2>Legacy</h2>
+
+<p>James Kerr</p>
+
+<div class="rating">
+★★★★★ <span>(4.8)</span>
+</div>
+
+<h3>$17.99</h3>
+
+<a href="YOUR_AFFILIATE_LINK_6" target="_blank" class="buy-btn">
+Buy Now
+</a>
+
+</div>
+
+<div class="book">
+
+<span class="badge">NEW</span>
+
+<button class="like-btn">
+<i class="fa-regular fa-heart"></i>
+</button>
+
+<img src="images/book7.jpg" alt="The Champion's Mind">
+
+<h2>The Champion's Mind</h2>
+
+<p>Jim Afremow</p>
+
+<div class="rating">
+★★★★★ <span>(4.7)</span>
+</div>
+
+<h3>$15.99</h3>
+
+<a href="YOUR_AFFILIATE_LINK_7" target="_blank" class="buy-btn">
+Buy Now
+</a>
+
+</div>
+
+<div class="book">
+
+<span class="badge">TRENDING</span>
+
+<button class="like-btn">
+<i class="fa-regular fa-heart"></i>
+</button>
+
+<img src="images/book8.jpg" alt="Relentless">
+
+<h2>Relentless</h2>
+
+<p>Tim Grover</p>
+
+<div class="rating">
+★★★★★ <span>(4.9)</span>
+</div>
+
+<h3>$19.99</h3>
+
+<a href="YOUR_AFFILIATE_LINK_8" target="_blank" class="buy-btn">
+Buy Now
+</a>
+
+</div>
+
+</div>
+
+</section>
+</div>
+</section>
+
+<section id="reviews" class="reviews">
+
+<h2 class="title">Customer Reviews</h2>
+
+<div class="review-container">
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p>Excellent books and fast service.</p>
+<h4>- John</h4>
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p>Highly recommended bookstore.</p>
+<h4>- Emma</h4>
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐
+<p>Great affiliate book collection.</p>
+<h4>- Michael</h4>
+</div>
+
+</div>
+
+</section>
+
+<footer id="contact">
+
+<h2>BookVerse</h2>
+
+<p>Discover the world's best books.</p>
+
+<p>© 2026 BookVerse. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
